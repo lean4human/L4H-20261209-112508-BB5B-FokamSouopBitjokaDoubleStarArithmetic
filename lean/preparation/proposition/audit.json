@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The ceiling of the positive sum divided by any admissible denominator is positive, so natural subtraction by one yields the ordinary difference even at the search endpoints.",
+      "clause": "rounded-lower-term",
+      "conclusion": "The natural-number expression gives the term in the paper exactly, including the position of the subtraction and multiplication.",
+      "definitions": "Multiply the denominator by twice the ceiling of the sum divided by it, subtract one inside the factor, and add the two individual ceilings to that factor.",
+      "dependencies": "The ceiling division notation on naturals is supplied by the Mathlib floor and division import and uses the same denominator in all three places.",
+      "hypotheses": "The calling minimum restricts the denominator to a positive natural number strictly below the positive sum of the counts.",
+      "nonvacuity": "For positive leaf counts the denominator one is allowed and evaluates to a finite natural-number candidate.",
+      "quantifiers": "A single term is computed for each denominator in the lower search, using the two fixed positive leaf counts.",
+      "scope_and_credit": "The term comes from the rounded Kneser obstruction in Theorem Six point Four of the authors' preprint.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The integer interval ends at the sum minus one, exactly equivalent to a strict upper bound by the sum. Repeated values still belong to the same image set.",
+      "clause": "denominator-minimum",
+      "conclusion": "The least member of the candidate set is the lower arithmetic minimum used in Problem One.",
+      "definitions": "The infimum is taken over the image of the admissible denominator interval under the rounded lower term.",
+      "dependencies": "The rounded lower term supplies the values, and the Mathlib natural-number lattice gives the least member of a nonempty candidate set as its infimum.",
+      "hypotheses": "Both leaf counts are positive. An admissible denominator is at least one and strictly less than their sum.",
+      "nonvacuity": "Denominator one witnesses membership because the sum of the two positive counts is at least two.",
+      "quantifiers": "A natural number belongs to the lower candidate set when at least one denominator in the stated integer interval yields it.",
+      "scope_and_credit": "Theorem Six point Four specifies the entire lower interval for positive leaves as used in the authors' question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The greatest common divisor is at most the smaller positive count and hence at most three times the sum, giving exact natural subtraction.",
+      "clause": "upper-construction-terms",
+      "conclusion": "The value in Lean is the lesser of the two construction expressions in the paper, with equality of the expressions allowed.",
+      "definitions": "The first value is three times the sum less the greatest common divisor. The second value is five times the larger count.",
+      "dependencies": "Natural greatest common divisor, maximum and binary minimum implement the three operations used in the paper.",
+      "hypotheses": "Each enlarged count is at least the positive original count on its own side, which places both in the positive integers.",
+      "nonvacuity": "The original pair can be used for the construction expressions and both yield finite natural numbers.",
+      "quantifiers": "For each eligible ordered enlargement, the inner minimum compares the two construction values for that very pair.",
+      "scope_and_credit": "The authors establish these upper constructions in Theorem Six point One and reuse them in Theorem Six point Eight.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality in either lower bound is allowed. The search has no upper cap on either coordinate, including beyond the finite verification range.",
+      "clause": "enlargement-minimum",
+      "conclusion": "The natural infimum of the candidate set gives the least construction value among all such pairs.",
+      "definitions": "The upper candidate set contains the inner construction minimum for each ordered pair of coordinatewise enlarged counts.",
+      "dependencies": "The set uses the two-term construction minimum and the Mathlib natural-number lattice instance for the infimum.",
+      "hypotheses": "The first enlarged count is at least the first original count, and the second enlarged count is at least the second original count.",
+      "nonvacuity": "The original pair satisfies both lower bounds. A nonempty subset of the natural numbers has an attained minimum even when the search is unbounded.",
+      "quantifiers": "The existential indices range over every ordered natural-number pair satisfying the two independent lower bounds.",
+      "scope_and_credit": "The authors' upper minimum in Theorem Six point Eight has the full enlargement domain. The finite theorem bounds the original counts for its verification.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The target includes equal leaf counts, counts equal to one, and arbitrarily large counts in both coordinate orders.",
+      "clause": "universal-equality",
+      "conclusion": "The requested proposition is equality of the two arithmetic minima. The Lean target states this equality for each admissible pair.",
+      "definitions": "The two operands are the lower denominator minimum and the upper enlargement minimum from the preceding clauses.",
+      "dependencies": "The proposition is stated using the two local definitions. The source bounds explain its host-order consequence and the fixed Trureturing theorem gives a proof of the equality.",
+      "hypotheses": "Both counts must be strictly positive, which exactly selects the original domain from the natural numbers used in Lean.",
+      "nonvacuity": "The pair of unit counts satisfies both guards and both minima then have at least one candidate.",
+      "quantifiers": "The two leaf counts are universally quantified in their given order, with separate positive guards and no comparison between the counts.",
+      "scope_and_credit": "Fokam Souop and Bitjoka asked the unrestricted question and reported the finite computation. Trureturing later proved the equality in Lean for the full domain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4b13e1c9f2bd06a07a13eee6e69dedf4969e84dd4a4409d744e051abf6ec44b9",
+  "repository": "lean4human/L4H-20261209-112508-BB5B-FokamSouopBitjokaDoubleStarArithmetic",
+  "reviewer_operation": "site-review-rdG-bDHGtijmw_l-fWyjEcCyV2DI8KoOKTJzSupcvO8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Section Nine, Problem One asks whether the same two arithmetic functions agree for every pair of positive integers. The two lower clauses account for all three ceilings and the entire denominator interval from Theorem Six point Four. The two upper clauses account for both construction terms from Theorem Six point One and the complete enlargement search of Theorem Six point Eight. The universal equality clause preserves the two positivity conditions and includes all pairs. The paper credits the finite verification to the original authors. The fixed later Lean declaration covers the complete equality.",
+  "source_digest": "abefe5ec4d5c4ec71f448536c751bb456b03db8aa0cc0ecfdf2ace8d75a0a782",
+  "target_id": "proposition"
+}

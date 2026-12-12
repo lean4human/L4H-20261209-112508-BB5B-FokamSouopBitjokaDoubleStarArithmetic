@@ -24,6 +24,30 @@
           "value": "对中心边两端的叶子数均为正整数的任意双星树，两个算术最小值相等就能确定包含该树为诱导子图的有限阿贝尔 Cayley 图的最小阶。定理六点四给出下界。原双星树是逐端增加叶子数后所得双星树的诱导子图，因此定理六点一的构造对每一组加大后的叶子数都给出一个上界。"
         }
       },
+      "review": {
+        "boundary_cases": "The lower denominator interval includes one and the sum minus one. An enlargement may leave either count unchanged. Unit counts and equal counts are included.",
+        "correspondence": {
+          "conclusion": "The target is equality of the two attained natural-number minima for every pair in the stated domain.",
+          "correspondence": "Natural ceiling division gives the paper's three ceilings. Both differences are nonnegative on eligible inputs. The candidate value sets are inhabited, so their natural-number infima give the intended minima.",
+          "definitions": "The lower minimum uses the denominator terms in Theorem Six point Four. The upper minimum uses the two construction terms in Theorem Six point One over all eligible enlargements as in Theorem Six point Eight.",
+          "hypotheses": "The universal inputs are ordered pairs of positive natural numbers. The lower indices are the positive integers below their sum. Each enlarged count is bounded below by the original count on its own side.",
+          "reviewer": "site-review-rdG-bDHGtijmw_l-fWyjEcCyV2DI8KoOKTJzSupcvO8",
+          "scope": "The question covers both orders of the two counts and imposes no size bound. The finite verification and the induced-host interpretation supply context for the arithmetic identity.",
+          "source_statement": "Problem One on printed page fifteen asks whether the rounded lower minimum and the enlargement upper minimum agree for all positive integer leaf counts."
+        },
+        "dependencies": "The target uses Mathlib's natural ceiling division, greatest common divisor, minimum, maximum, and infimum of a natural-number set. The fixed Trureturing result is used separately by the proof submission.",
+        "domains": "The signed integer indices in the paper lie in the natural numbers by positivity of the denominator and by the coordinatewise lower bounds on the enlarged counts.",
+        "evidence": {
+          "audit_sha256": "1a846e217937a223b48f093e546fc885b7e3ef44afc17dca3cc1ccb0b23a7ccb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4b13e1c9f2bd06a07a13eee6e69dedf4969e84dd4a4409d744e051abf6ec44b9"
+        },
+        "nonvacuity": "A positive pair has sum at least two, making denominator one eligible. The original pair is an eligible enlargement. These witnesses ensure each value set has a least member.",
+        "preparer": "site-publication-0baf189b8ca26b2249158ef62129eadd0323818c",
+        "reviewer": "site-review-rdG-bDHGtijmw_l-fWyjEcCyV2DI8KoOKTJzSupcvO8",
+        "source_sha256": "abefe5ec4d5c4ec71f448536c751bb456b03db8aa0cc0ecfdf2ace8d75a0a782",
+        "target_digest": "2ceb71009f12fb208d7042c36bef0c09b18d682435d3680cb35a51f8ceb57ae1"
+      },
       "source": {
         "authors": [
           "Rigobert Fokam Souop",
@@ -35,7 +59,7 @@
         "revision": "0baf189b8ca26b2249158ef62129eadd0323818c",
         "sha256": "abefe5ec4d5c4ec71f448536c751bb456b03db8aa0cc0ecfdf2ace8d75a0a782"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "2ceb71009f12fb208d7042c36bef0c09b18d682435d3680cb35a51f8ceb57ae1"
     }
   }
