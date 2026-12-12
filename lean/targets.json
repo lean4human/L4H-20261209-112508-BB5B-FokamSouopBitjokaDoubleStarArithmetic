@@ -16,12 +16,12 @@
         "en": {
           "statement": "For positive integers $a,b$, define\n$$\nL_*(a,b)=\\min_{\\substack{h\\in\\mathbb{Z}\\\\1\\le h<a+b}}\nh\\left(2\\left\\lceil\\frac{a+b}{h}\\right\\rceil-1+\n\\left\\lceil\\frac{a}{h}\\right\\rceil+\\left\\lceil\\frac{b}{h}\\right\\rceil\\right)\n$$\nand\n$$\nU(a,b)=\\min_{\\substack{A,B\\in\\mathbb{Z}\\\\ A\\ge a,\\ B\\ge b}}\n\\min\\left\\{3(A+B)-\\gcd(A,B),\\,5\\max(A,B)\\right\\}.\n$$\nIs $L_*(a,b)=U(a,b)$ for every pair of positive integers $a,b$?",
           "title": "Fokam Souop–Bitjoka Problem 1 on the arithmetic minima for double stars",
-          "value": "Equality identifies the minimum order of a finite abelian Cayley graph containing the double star as an induced subgraph. Theorem 6.4 supplies the lower bound and Theorem 6.1 supplies the upper bound for each enlargement of the two leaf counts."
+          "value": "For every double star with positive leaf counts, equality of the two arithmetic minima determines the least order of a finite abelian Cayley graph containing it as an induced subgraph. Theorem Six point Four gives the lower bound. The constructions in Theorem Six point One give an upper bound for each pair of enlarged leaf counts because the original double star is an induced subgraph of the enlarged one."
         },
         "zh": {
           "statement": "对正整数 $a,b$，定义\n$$\nL_*(a,b)=\\min_{\\substack{h\\in\\mathbb{Z}\\\\1\\le h<a+b}}\nh\\left(2\\left\\lceil\\frac{a+b}{h}\\right\\rceil-1+\n\\left\\lceil\\frac{a}{h}\\right\\rceil+\\left\\lceil\\frac{b}{h}\\right\\rceil\\right)\n$$\n以及\n$$\nU(a,b)=\\min_{\\substack{A,B\\in\\mathbb{Z}\\\\ A\\ge a,\\ B\\ge b}}\n\\min\\left\\{3(A+B)-\\gcd(A,B),\\,5\\max(A,B)\\right\\}.\n$$\n是否对每一对正整数 $a,b$ 都有 $L_*(a,b)=U(a,b)$？",
           "title": "Fokam Souop 与 Bitjoka 的双星树算术最小值问题（问题 1）",
-          "value": "若两者相等，就能确定包含该双星树为诱导子图的有限阿贝尔 Cayley 图的最小阶。定理 6.4 给出下界，定理 6.1 为两端叶子数的每一种扩大取值提供上界。"
+          "value": "对中心边两端的叶子数均为正整数的任意双星树，两个算术最小值相等就能确定包含该树为诱导子图的有限阿贝尔 Cayley 图的最小阶。定理六点四给出下界。原双星树是逐端增加叶子数后所得双星树的诱导子图，因此定理六点一的构造对每一组加大后的叶子数都给出一个上界。"
         }
       },
       "source": {
@@ -29,11 +29,11 @@
           "Rigobert Fokam Souop",
           "Laurent Bitjoka"
         ],
-        "locator": "§9, Problem 1, printed p. 15. The minima are defined in Theorem 6.4 (p. 9) and Theorem 6.8 (pp. 10–11).",
+        "locator": "Section Nine, Problem One, on printed page fifteen. Theorem Six point Four on page nine defines the rounded lower minimum. Theorem Six point Eight on pages ten and eleven defines the enlargement upper minimum.",
         "path": "README.md",
-        "prior_credit": "Fokam Souop and Bitjoka pose Problem 1 and verify the finite range in Theorem 6.8. The TrureTuring project proves the unrestricted arithmetic identity in D5.S3.Combinatorics.Graph.CayleyGraphs.DoubleStarArithmetic.result.",
-        "revision": "a33a87c1366f3a4474a9b601aa1443c321a1b166",
-        "sha256": "180af631d17c0fcd72d06fa83f2b1b97510a792d5c5ac6abbe608338ef2773fb"
+        "prior_credit": "Rigobert Fokam Souop and Laurent Bitjoka posed the question and verified the finite range of Theorem Six point Eight. Trureturing proved the equality of the two arithmetic minima for every ordered pair of positive integer leaf counts in Lean.",
+        "revision": "0baf189b8ca26b2249158ef62129eadd0323818c",
+        "sha256": "abefe5ec4d5c4ec71f448536c751bb456b03db8aa0cc0ecfdf2ace8d75a0a782"
       },
       "state": "preparing",
       "target_digest": "2ceb71009f12fb208d7042c36bef0c09b18d682435d3680cb35a51f8ceb57ae1"
